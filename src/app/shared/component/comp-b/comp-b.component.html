@@ -1,0 +1,131 @@
+<div class="container mt-4 p-3 border rounded bg-white">
+  <h3 class="text-center text-danger mb-3">Nested Objects Parent-Child</h3>
+
+ 
+
+<div class="alert alert-primary" role="alert">
+  The meeting titled {{ getMeeting.title }} will take place on {{ getMeeting.schedule.date }} at {{ getMeeting.schedule.time }} in
+   {{ getMeeting.schedule.location.room }}, {{ getMeeting.schedule.location.city }}.
+</div>
+
+<div class="alert alert-secondary" role="alert">
+  {{ getStudent.name }} scored {{ getStudent.grades.subjects[0].marks }} in {{ getStudent.grades.subjects[0].name }} and 
+  {{ getStudent.grades.subjects[1].marks }} in {{ getStudent.grades.subjects[1].name }}, making her overall grade 
+  {{ getStudent.grades.overall }}%.
+</div>
+
+<div class="alert alert-success" role="alert">
+  Employee {{ getEmployee.info.name }} works as {{ getEmployee.info.position }} in the {{ getEmployee.info.department.name }} 
+  department on floor {{ getEmployee.info.department.floor }}.
+</div>
+
+<div class="alert alert-danger" role="alert">
+  Passenger {{ getBooking.passenger.name }}, aged {{ getBooking.passenger.age }}, is traveling from {{ getBooking.trip.from }} 
+  to {{ getBooking.trip.to }} on {{ getBooking.trip.date }}, seat {{ getBooking.trip.seat.type }} {{ getBooking.trip.seat.number }}.
+</div>
+
+<div class="alert alert-warning" role="alert">
+  The course {{ getCourse.title }} lasts {{ getCourse.duration }} and is taught by {{ getCourse.instructor.name }} 
+  (Email: {{ getCourse.instructor.contact.email }}, Phone: {{ getCourse.instructor.contact.phone }}).
+</div>
+
+<div class="alert alert-info" role="alert">
+  {{ getOrder.customer.name }} purchased a {{ getOrder.items[0].name }} and {{ getOrder.items[1].name }} for a total of 
+  ₹{{ getOrder.total }}.
+</div>
+
+<div class="alert alert-success" role="alert">
+  {{ getPlaylist.createdBy }}’s {{ getPlaylist.name }} playlist includes {{ getPlaylist.songs[0].title }} by 
+  {{ getPlaylist.songs[0].artist }}.
+</div>
+
+<div class="alert alert-dark" role="alert">
+  {{ getEnrollment.student.name }} (ID: {{ getEnrollment.student.id }}) is enrolled in {{ getEnrollment.student.program.name }} 
+  in the {{ getEnrollment.student.program.department }} department for {{ getEnrollment.semester }} semester.
+</div>
+
+<div class="alert alert-primary" role="alert">
+  {{ getPatientRecord.name }} visited {{ getPatientRecord.visit.doctor.name }} from {{ getPatientRecord.visit.doctor.department }} 
+  on {{ getPatientRecord.visit.date }}.
+</div>
+
+<div class="alert alert-secondary" role="alert">
+  {{getTransaction.account.holder}} credited ₹{{getTransaction.details.amount}} to his account at the {{getTransaction.details.branch.name}} 
+  branch (IFSC: {{ getTransaction.details.branch.ifsc }}) on {{ getTransaction.details.date }}.
+</div>
+
+<div class="alert alert-success" role="alert">
+  The {{ getProduct.manufacturer.brand }} {{ getProduct.name }} costs ₹{{ getProduct.price }} and has a {{ getProduct.reviews.rating }}
+  -star rating from {{ getProduct.reviews.total }} reviews.
+</div>
+
+<div class="alert alert-danger" role="alert">
+  {{ getMovie.info.title }}, directed by {{ getMovie.info.director.name }}, was released in {{ getMovie.info.release.year }} in the 
+  {{ getMovie.info.release.language }} language.
+</div>
+
+<div class="alert alert-warning" role="alert">
+  Shipment {{ getShipment.trackingId }} is currently {{ getShipment.status.current }} to {{ getShipment.destination.city }}, 
+  {{ getShipment.destination.country }} (Last updated: {{ getShipment.status.lastUpdated }}).
+</div>
+
+<div class="alert alert-info" role="alert">
+  {{ getAdmission.student.name }} has been admitted to {{ getAdmission.college.name }} for {{ getAdmission.college.course }} 
+  from {{ getAdmission.session.start }} to {{ getAdmission.session.end }}.
+</div>
+
+<div class="alert alert-success" role="alert">
+  {{ getConference.name }} {{ getConference.year }} in {{ getConference.location.city }} will feature talks on 
+  {{ getConference.speakers[0].topic }} and {{ getConference.speakers[1].topic }}.
+</div>
+
+<div class="alert alert-dark" role="alert">
+  Invoice {{ getInvoice.invoiceNo }} for {{ getInvoice.customer.name }} in {{ getInvoice.customer.city }} 
+  totals ₹{{ getInvoice.billing.total }} (items: {{ getInvoice.billing.items[0].name }}, {{ getInvoice.billing.items[1].name }}).
+</div>
+
+<div class="alert alert-primary" role="alert">
+  {{ getOrderNow.customer.name }} from {{ getOrderNow.customer.location }} ordered {{ getOrderNow.items[0].name }} and 
+  {{ getOrderNow.items[1].name }}; total ₹{{ getOrderNow.totalAmount }}. Status: {{ getOrderNow.status }}.
+</div>
+
+<div class="alert alert-secondary" role="alert">
+  {{ getTicket.passenger.name }} is traveling from {{ getTicket.flight.route.from }} to {{ getTicket.flight.route.to }} 
+  on flight {{ getTicket.flight.number }}.
+</div>
+
+<div class="alert alert-success" role="alert">
+  Transaction {{ getTransactionBank.txnId }} sent ₹{{ getTransactionBank.amount }} from {{ getTransactionBank.sender.name }} 
+  to {{ getTransactionBank.receiver.name }} on {{ getTransactionBank.date }}.
+</div>
+
+<div class="alert alert-danger" role="alert">
+  The laptop {{ getProductSell.title }} with {{ getProductSell.specs.processor }}, {{ getProductSell.specs.storage }}, 
+  and color {{ getProductSell.specs.color }} costs ₹{{ getProductSell.price }}.
+</div>
+
+<div class="alert alert-warning" role="alert">
+  {{ getGuestBook.guest.name }} booked at {{ getGuestBook.hotel.name }}, {{ getGuestBook.hotel.city }}, room {{getGuestBook.room.number}} 
+  ({{ getGuestBook.room.type }}), for {{ getGuestBook.guest.nights }} nights starting {{ getGuestBook.checkIn }}.
+</div>
+
+<div class="alert alert-info" role="alert">
+  {{ getCart.user.name }} has {{ getCart.items[0].quantity }} {{ getCart.items[0].name }} and {{ getCart.items[1].quantity }} 
+  {{ getCart.items[1].name }} in cart, total ₹{{ getCart.total }}.
+</div>
+
+<div class="alert alert-danger" role="alert">
+  {{ getRestaurantOrder.customer.name }} at table {{ getRestaurantOrder.customer.table }} ordered {{ getRestaurantOrder.items[0].name }} 
+  and {{ getRestaurantOrder.items[1].name }}.
+</div>
+
+<div class="alert alert-secondary" role="alert">
+  The {{getClassSchedule.subject}} class with {{getClassSchedule.teacher.name}} is from {{getClassSchedule.time.start}} to {{getClassSchedule.time.end}} 
+  in room {{ getClassSchedule.teacher.room }}.
+</div>
+
+<div class="alert alert-primary" role="alert">
+  Order {{ getEcommerceOrder.orderId }} by {{ getEcommerceOrder.customer.name }} includes {{ getEcommerceOrder.items[0].name }} and 
+  {{ getEcommerceOrder.items[1].name }}. Payment mode: {{ getEcommerceOrder.payment.mode }}, status: {{ getEcommerceOrder.payment.status }}. 
+  Delivery expected by {{ getEcommerceOrder.delivery.expected }} ({{ getEcommerceOrder.delivery.status }}).
+</div>
